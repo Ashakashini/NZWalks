@@ -1,0 +1,14 @@
+2026-02-15 22:35:20.519 +05:30 [INF] User profile is available. Using 'C:\Users\Asha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-02-15 22:35:20.710 +05:30 [INF] Now listening on: https://localhost:7111
+2026-02-15 22:35:20.712 +05:30 [INF] Now listening on: http://localhost:5163
+2026-02-15 22:35:20.807 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-15 22:35:20.808 +05:30 [INF] Hosting environment: Development
+2026-02-15 22:35:20.809 +05:30 [INF] Content root path: C:\Users\Asha\source\repos\NZWalks\NZWalks.API
+2026-02-15 22:35:21.334 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-02-15 22:35:21.655 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 320.3787ms
+2026-02-15 22:35:21.661 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_vs/browserLink - null null
+2026-02-15 22:35:21.665 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - null null
+2026-02-15 22:35:23.144 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_vs/browserLink - 200 null text/javascript; charset=UTF-8 1482.3866ms
+2026-02-15 22:35:23.211 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 1545.8522ms
+2026-02-15 22:35:23.280 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-02-15 22:35:24.622 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1342.2337ms

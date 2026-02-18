@@ -1,0 +1,1 @@
+﻿INSERT INTO [dbo].[Regions] ([Id], [Code], [Name], [RegionImageUrl]) VALUES ('deeacccd-cbd1-428d-9066-4137c14e07ff', 'TN', 'Tamil Nadu', 'https://www.freepik.com/free-photo/mahabodhi-temple-night-bodh-gaya-india-site-where-gautam-buddha-attained-enlightenment_26227128.htm#fromView=search&page=1&position=7&uuid=7d14c1ce-8467-4b94-bfff-86dbf4b1fbb8&query=Tamil+Nadu')

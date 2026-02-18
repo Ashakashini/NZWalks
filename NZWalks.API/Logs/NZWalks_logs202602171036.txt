@@ -1,0 +1,2 @@
+2026-02-17 10:36:21.530 +05:30 [WRN] This is a warning log
+2026-02-17 10:36:21.599 +05:30 [ERR] This is a error log
