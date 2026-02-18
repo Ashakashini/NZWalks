@@ -16,7 +16,7 @@ namespace NZWalks.API.Controllers
     //https://localhost:7111/api/Region
     [Route("api/[controller]")]
     [ApiController]
-    //[Authorize]
+    [Authorize]
     public class RegionsController : ControllerBase
     {
         private readonly NZWalksDbContext dbContext;
